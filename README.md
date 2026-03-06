@@ -334,7 +334,7 @@ Zum decrypten habe ich hier hashcat genutzt. (ist übrigens für Gnu/Linux Arch 
 ![alt text](image-17.png)
 
 > [!NOTE]
-> Dies würde aber 4.6 * 10^29 Kombis geben und würde 146 Milliarden Jahre dauern. Nicht wirklich zu empfählen. (Even mit ~100 GB/s GPU)
+> Dies würde aber 4.6 * 10^29 Kombis geben und würde 146 Milliarden Jahre dauern. Nicht wirklich zu empfehlen. (Even mit ~100 GB/s GPU)
 
 > [!IMPORTANT]
 > Man könnte sich das leben leichter machen und eine sogenannte `wordlists` verwenden. Aber diese erhalten halt auch nur die am meist genutzten Passwörter!
